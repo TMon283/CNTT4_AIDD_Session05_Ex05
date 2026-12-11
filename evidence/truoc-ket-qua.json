@@ -1,0 +1,44 @@
+{
+  "cards": [
+    "Phòng Họp Sao Mai",
+    "Phòng Hội Thảo Titan",
+    "Phòng Sáng Tạo",
+    "Phòng Điều Hành",
+    "Phòng Họp Nhanh",
+    "Phòng Tập Huấn"
+  ],
+  "results": [
+    {
+      "the": 1,
+      "ten_tren_the": "Phòng Họp Sao Mai",
+      "form_hien": "Phòng Sen",
+      "select_value": "1",
+      "thong_bao": "Đã đặt phòng",
+      "api_con_song": true
+    },
+    {
+      "the": 2,
+      "ten_tren_the": "Phòng Hội Thảo Titan",
+      "form_hien": "Phòng Trúc",
+      "select_value": "2",
+      "thong_bao": "Đã đặt phòng",
+      "api_con_song": true
+    },
+    {
+      "the": 3,
+      "ten_tren_the": "Phòng Sáng Tạo",
+      "form_hien": "Phòng Mai",
+      "select_value": "3",
+      "thong_bao": "Đã đặt phòng",
+      "api_con_song": true
+    },
+    {
+      "the": 4,
+      "ten_tren_the": "Phòng Điều Hành",
+      "form_hien": "Phòng Sen",
+      "select_value": "1",
+      "thong_bao": "",
+      "api_con_song": false
+    }
+  ]
+}

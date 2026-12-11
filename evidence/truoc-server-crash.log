@@ -1,0 +1,16 @@
+(node:958) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+API: http://localhost:5191
+file:///home/claude/work/before/server/index.js:50
+    db.prepare('INSERT INTO bookings (room_id, owner, title, date, start_time, end_time) VALUES (?, ?, ?, ?, ?, ?)').run(
+                                                                                                                     ^
+
+Error: FOREIGN KEY constraint failed
+    at Server.<anonymous> (file:///home/claude/work/before/server/index.js:50:118)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5) {
+  code: 'ERR_SQLITE_ERROR',
+  errcode: 787,
+  errstr: 'constraint failed'
+}
+
+Node.js v22.23.5

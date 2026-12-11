@@ -1,0 +1,33 @@
+{
+  "cards": [
+    "Phòng Sen",
+    "Phòng Trúc",
+    "Phòng Mai"
+  ],
+  "results": [
+    {
+      "the": 1,
+      "ten_tren_the": "Phòng Sen",
+      "form_hien": "Phòng Sen",
+      "select_value": "1",
+      "thong_bao": "Đã đặt phòng",
+      "api_con_song": true
+    },
+    {
+      "the": 2,
+      "ten_tren_the": "Phòng Trúc",
+      "form_hien": "Phòng Trúc",
+      "select_value": "2",
+      "thong_bao": "Đã đặt phòng",
+      "api_con_song": true
+    },
+    {
+      "the": 3,
+      "ten_tren_the": "Phòng Mai",
+      "form_hien": "Phòng Mai",
+      "select_value": "3",
+      "thong_bao": "Đã đặt phòng",
+      "api_con_song": true
+    }
+  ]
+}
